@@ -1,0 +1,33 @@
+
+# --- CORE API & WEB FRAMEWORK ---
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+numpy
+
+# --- GEMINI EMBEDDINGS ---
+google-generativeai
+langchain-google-genai
+sentence-transformers
+
+#--- VECTOR DB & RETRIEVAL ---
+qdrant-client
+
+# --- DATA INGESTION & DOCUMENT PARSING ---
+unstructured
+python-pptx
+python-docx
+pypdf
+beautifulsoup4
+pdfplumber
+
+
+# --- OBSERVABILITY & DISTRIBUTED TRACING ---
+langsmith
+logfire[fastapi,requests]
+loguru
+
+
+
+
