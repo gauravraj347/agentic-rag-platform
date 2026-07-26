@@ -1,4 +1,5 @@
 from langgraph.graph import StateGraph, END
+from langgraph.checkpoint.memory import MemorySaver
 from app.agents.state import AgentState
 from app.agents.nodes.planner import planner_node
 from app.agents.nodes.retriever import retrieve_node
@@ -41,4 +42,10 @@ workflow.add_edge("retriever", "responder")
 workflow.add_edge("responder", END)
 
 
-rag_agent = workflow.compile()
+# --- MEMORY UPGRADE ---
+# MemorySaver allows the agent to remember conversations based on 'thread_id'
+checkpointer = MemorySaver()
+
+
+# 4. Compile the Graph with Memory
+rag_agent = workflow.compile(checkpointer=checkpointer)

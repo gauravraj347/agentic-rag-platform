@@ -5,6 +5,7 @@ uvicorn[standard]
 python-dotenv
 requests
 numpy
+streamlit
 
 # --- GEMINI EMBEDDINGS ---
 google-generativeai
@@ -13,6 +14,13 @@ sentence-transformers
 
 #--- VECTOR DB & RETRIEVAL ---
 qdrant-client
+flashrank                   
+
+# --- LANGCHAIN & AGENTIC ORCHESTRATION ---
+langchain                   
+langgraph                   
+langchain-groq              
+pydantic>=2.0.0  
 
 # --- DATA INGESTION & DOCUMENT PARSING ---
 unstructured
