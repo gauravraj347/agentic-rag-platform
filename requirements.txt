@@ -36,6 +36,9 @@ langsmith
 logfire[fastapi,requests]
 loguru
 
-
+# --- GUARDRAILS ---
+nemoguardrails
+langchain-nvidia-ai-endpoint
+langchain-google-vertexai
 
 
