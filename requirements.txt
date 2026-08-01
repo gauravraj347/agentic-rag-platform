@@ -41,4 +41,5 @@ nemoguardrails
 langchain-nvidia-ai-endpoint
 langchain-google-vertexai
 
-
+# --- LLM GATEWAY ---
+portkey-ai    
